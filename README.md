@@ -6,6 +6,8 @@ Private Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslin
 
 Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat und Memewerk benötigen insgesamt drei Plätze.
 
+Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
+
 ## Technische Vorschau
 
 Dieses Repository enthält die veröffentlichte Website für GitHub Pages. Der Browser, der die Lobby erstellt, führt die Spielregeln in WebAssembly aus und muss geöffnet bleiben. Das gilt auch nach Übergabe der Spielleitung. Die Verbindung läuft über WebRTC mit PeerJS zur Vermittlung. Manche Netzwerke blockieren die Direktverbindung. Verwende einen Spitznamen und teile den Link nur mit deiner Gruppe.

@@ -8,6 +8,8 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
+Bei **Flottenfunk** zieht ihr vier Schiffe aus dem Hafen auf die Karte oder tippt auf das gewünschte Startfeld. Mit **Drehen** oder **R** ändert ihr die Richtung. Für einen schnellen Start wählt **Zufall**. Haben beide **Flotte bereit** gedrückt, beginnt das Gefecht. Die größere Karte zeigt, wo der nächste Schuss fällt.
+
 Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und eigene Begriffe festlegen. Nach der letzten Runde könnt ihr die Bilder aus dem gemeinsamen Skizzenbuch als PNG speichern.
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.

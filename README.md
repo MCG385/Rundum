@@ -1,0 +1,13 @@
+# Rundum
+
+[Direkt spielen](https://mcg385.github.io/Rundum/)
+
+Private Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker und Memewerk wechseln. Looprace ist eine Vorschau.
+
+Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat und Memewerk benötigen insgesamt drei Plätze.
+
+## Technische Vorschau
+
+Dieses Repository enthält die veröffentlichte Website für GitHub Pages. Der Browser, der die Lobby erstellt, führt die Spielregeln in WebAssembly aus und muss geöffnet bleiben. Das gilt auch nach Übergabe der Spielleitung. Die Verbindung läuft über WebRTC mit PeerJS zur Vermittlung. Manche Netzwerke blockieren die Direktverbindung. Verwende einen Spitznamen und teile den Link nur mit deiner Gruppe.
+
+Die Lizenzen der eingebundenen Komponenten stehen in [THIRD_PARTY.txt](THIRD_PARTY.txt).

@@ -20,7 +20,7 @@ Die Lobby ist zunächst privat. Aktiviere beim Erstellen „Öffentliche Lobby�
 
 In der Lobby scrollen Spielauswahl und Spielerliste getrennt. Im Profil lassen sich zwölf Figuren, 16 Farben, elf Accessoires für Kopf und Gesicht und sechs animierte Effekte kombinieren. Die Vorschau lässt sich pausieren.
 
-Für **Memewerk** stehen 64 Bilder und 18 GIFs zur Wahl. Über „Motiv wechseln“ durchsuchst du die Galerie. Bis zu sechs Textfelder lassen sich per Maus, Finger oder Pfeiltasten platzieren. Schrift, Größe, Farbe, Kontur und Drehung gelten für das gewählte Feld. Nach der Abstimmung kannst du ein PNG speichern. Browser mit WebCodecs-Bilddecoder und OffscreenCanvas bieten zusätzlich einen animierten GIF-Export. Jedes neue Motiv hat einen Bildnachweis. Siehe auch [Bildquellen](MEMES.md).
+Bei **Memewerk** zieht das Spiel für alle pro Runde dasselbe Motiv aus 64 Bildern und 18 GIFs. Innerhalb einer Partie kommt jedes Motiv höchstens einmal vor. Bis zu sechs Textfelder lassen sich per Maus, Finger oder Pfeiltasten platzieren. Schrift, Größe, Farbe, Kontur und Drehung gelten für das gewählte Feld. Nach der Abstimmung kannst du ein PNG speichern. Browser mit WebCodecs-Bilddecoder und OffscreenCanvas bieten zusätzlich einen animierten GIF-Export. Jedes neue Motiv hat einen Bildnachweis. Siehe auch [Bildquellen](MEMES.md).
 
 ## Technische Vorschau
 

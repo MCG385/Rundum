@@ -2,7 +2,7 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker und Memewerk wechseln. Looprace ist eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker und Memewerk wechseln. Looprace ist eine Vorschau.
 
 Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat und Memewerk benötigen insgesamt drei Plätze.
 
@@ -16,7 +16,15 @@ Nach „Spiel starten“ legt die Leitung die Regeln direkt in Kritzelblitz, Bil
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Für den Lückentextmodus gibt es 90 Aufgaben und 286 Antworten. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 
+Die Lobby ist zunächst privat. Aktiviere beim Erstellen „Öffentliche Lobby“ oder klicke später neben „Einladen“ auf „Privat“. Über „Offene Lobbys“ kann dann jeder ohne Einladung beitreten. Die Suche zeigt Spiel und Belegung mit einer kurzen Kennung. Profilnamen, Einladungscode und Spielstand bleiben außerhalb der Liste. Beim Sperren oder Starten wird die Freigabe zurückgesetzt. Volle Tische werden ausgeblendet und tauchen bei einem freien Platz wieder auf.
+
+In der Lobby scrollen Spielauswahl und Spielerliste getrennt. Im Profil lassen sich zwölf Figuren, 16 Farben, elf Accessoires für Kopf und Gesicht und sechs animierte Effekte kombinieren. Die Vorschau lässt sich pausieren.
+
+Für **Memewerk** stehen 64 Bilder und 18 GIFs zur Wahl. Über „Motiv wechseln“ durchsuchst du die Galerie. Bis zu sechs Textfelder lassen sich per Maus, Finger oder Pfeiltasten platzieren. Schrift, Größe, Farbe, Kontur und Drehung gelten für das gewählte Feld. Nach der Abstimmung kannst du ein PNG speichern. Browser mit WebCodecs-Bilddecoder und OffscreenCanvas bieten zusätzlich einen animierten GIF-Export. Jedes neue Motiv hat einen Bildnachweis. Siehe auch [Bildquellen](MEMES.md).
+
 ## Technische Vorschau
+
+Die Liste offener Lobbys wird auf GitHub Pages von einem Browser mit einer freigegebenen Lobby verwaltet. Wenn er ausfällt, können andere offene Lobbys die Liste neu aufbauen. Das kann einige Sekunden dauern. Eine laufende Partie selbst benötigt weiter ihren ursprünglichen Gastgeber. Wer eine offene Lobby sucht oder anbietet, verbindet sich per WebRTC mit anderen Browsern. Dabei können andere Teilnehmer die IP-Adresse sehen. Verwendet einen Spitznamen.
 
 Dieses Repository enthält die veröffentlichte Website für GitHub Pages. Der Browser, der die Lobby erstellt, führt die Spielregeln in WebAssembly aus und muss geöffnet bleiben. Das gilt auch nach Übergabe der Spielleitung. Die Verbindung läuft über WebRTC mit PeerJS zur Vermittlung. Manche Netzwerke blockieren die Direktverbindung. Verwende einen Spitznamen und teile den Link nur mit deiner Gruppe.
 

@@ -14,6 +14,8 @@ Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für ein
 
 Nach „Spiel starten“ legt die Leitung die Regeln direkt in Kritzelblitz, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
+Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Für den Lückentextmodus gibt es 90 Aufgaben und 286 Antworten. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
+
 ## Technische Vorschau
 
 Dieses Repository enthält die veröffentlichte Website für GitHub Pages. Der Browser, der die Lobby erstellt, führt die Spielregeln in WebAssembly aus und muss geöffnet bleiben. Das gilt auch nach Übergabe der Spielleitung. Die Verbindung läuft über WebRTC mit PeerJS zur Vermittlung. Manche Netzwerke blockieren die Direktverbindung. Verwende einen Spitznamen und teile den Link nur mit deiner Gruppe.

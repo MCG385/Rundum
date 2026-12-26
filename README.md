@@ -8,6 +8,8 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
+Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und eigene Begriffe festlegen. Nach der letzten Runde könnt ihr die Bilder aus dem gemeinsamen Skizzenbuch als PNG speichern.
+
 ## Technische Vorschau
 
 Dieses Repository enthält die veröffentlichte Website für GitHub Pages. Der Browser, der die Lobby erstellt, führt die Spielregeln in WebAssembly aus und muss geöffnet bleiben. Das gilt auch nach Übergabe der Spielleitung. Die Verbindung läuft über WebRTC mit PeerJS zur Vermittlung. Manche Netzwerke blockieren die Direktverbindung. Verwende einen Spitznamen und teile den Link nur mit deiner Gruppe.

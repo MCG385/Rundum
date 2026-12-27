@@ -2,13 +2,17 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL und Undercover wechseln. Looprace ist eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover und „Wer bin ich?“ wechseln. Zehn Spiele sind spielbar. Sechs weitere Spiele und Looprace haben eine Vorschau.
+
+Bei **Wer bin ich?** sehen alle deine Karte außer dir. Wählt einen Stapel mit Tieren, Berufen, Dingen oder Essen, mischt alle 80 Karten oder wählt „Selbst schreiben“. Dann habt ihr 45 Sekunden, um euch jeweils für eine andere Person eine Karte auszudenken. Wer keine Idee hat, kann eine Karte ziehen. Nach Ablauf der Zeit passiert das automatisch.
+
+Jede Runde stellt ihr gleichzeitig eine Ja-Nein-Frage (40 Sekunden), beantwortet eine andere Frage (25 Sekunden) und gebt einen Tipp ab oder passt (25 Sekunden). Eure bisherigen Antworten bleiben sichtbar. Testspieler verstehen die vorgeschlagenen Fragen und antworten bei unbekannten Formulierungen mit „Unsicher“. Sobald die Tipps ausgewertet sind, gewinnen alle, die richtig geraten haben. Im Spieleabend erhalten sie je einen Punkt. Nach 4, 6 oder 9 Runden endet die Partie auch ohne Treffer.
 
 Bei **Undercover** kennt eine Person nur die Kategorie. Alle anderen sehen dasselbe Geheimwort. Öffnet eure Rolle und bestätigt mit „Bereit“. Gebt reihum in 30 Sekunden einen kurzen Hinweis. Nach einer oder zwei Hinweisrunden habt ihr 30, 60 oder 120 Sekunden für die Diskussion im Spiel. Die Leitung kann die geheime Wahl vorziehen.
 
 Die meisten Stimmen entscheiden. Bei Gleichstand gibt es eine Stichwahl unter den Führenden. Ohne eindeutige Wahl oder bei falschem Verdacht gewinnt die verdeckte Person. Bei richtiger Wahl gewinnt das Team, außer die aktivierte letzte Chance gelingt. Dafür muss die enttarnte Person das Wort in 20 Sekunden erraten. Im Spieleabend erhält jedes Mitglied der Siegerseite einen Punkt. Testspieler nutzen vorgegebene Hinweise und wählen zufällig.
 
-Auf GitHub Pages verwaltet der Browser der Lobbygründung den vollständigen Spielstand, auch die Rollen. Spielt daher mit einer vertrauten Gruppe.
+Auf GitHub Pages verwaltet der Browser der Lobbygründung den vollständigen Spielstand, auch die geheimen Rollen und Karten. Spielt daher mit einer vertrauten Gruppe.
 
 Bei **Stille Post XXL** starten drei bis acht Personen gleichzeitig mit einem eigenen Satz. Mit „Idee würfeln“ bekommt ihr Vorschläge. Danach zeichnet oder beschreibt ihr immer nur den vorigen Beitrag. Für Bilder stehen 60, 90 oder 120 Sekunden zur Wahl, für Sätze jeweils die Hälfte. Bei Zeitablauf geht der letzte gespeicherte Entwurf weiter. „Frei“ schaltet die Uhr ab.
 
@@ -36,7 +40,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

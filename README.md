@@ -2,7 +2,15 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena und Wortagenten wechseln. Fünfzehn Spiele sind spielbar. Quizshow und Looprace haben eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten und Quizshow wechseln. Sechzehn Spiele sind spielbar. Looprace ist eine Demo.
+
+Bei der **Quizshow** spielen zwei bis acht Personen. Zum Ausprobieren genügt ein Testspieler. Die Leitung wählt 3, 5 oder 8 Fragen aus 60 selbst formulierten Aufgaben. Es gibt Kopfsport, Wörter, Weltreise, Natur, Alltag und einen Mix aus allen Themen. Ihr habt jeweils 10, 15 oder 20 Sekunden zum Buzzern und danach genauso lange zum Antworten.
+
+Wer zuerst buzzert, darf eine der vier Antworten wählen. Eine richtige Antwort bringt zwei Punkte. Bei einer falschen Antwort oder Zeitüberschreitung dürfen die anderen erneut buzzern. Falsche Antworten bleiben für alle markiert. Wer schon dran war, setzt bis zur nächsten Frage aus. Buzzert niemand oder sind alle Versuche verbraucht, wird die Frage ohne Punkte aufgelöst. Die Leitung kann direkt zur nächsten Frage wechseln. Sonst geht es nach zehn Sekunden automatisch weiter.
+
+Den **50:50-Joker** kann jeder einmal pro Partie nutzen, wenn mehr als zwei Antworten offen sind. Nur die Person am Buzzer sieht die reduzierte Auswahl. Die Uhr läuft weiter.
+
+Unter **Eigene Fragen** kannst du ein Paket mit 1 bis 12 Fragen erstellen, bearbeiten und löschen. Gib vier unterschiedliche Antworten an und markiere die richtige. Die Fragen bleiben im aktuellen Browser gespeichert. Nur wenn du dieses Paket wählst, werden alle enthaltenen Fragen mit gemischter Reihenfolge und zufällig angeordneten Antworten gespielt. Der Spielstand enthält dann auch die Fragen und Lösungen. Die Spielleitung kann selbst mitraten und kennt bei eigenen Fragen die Antworten bereits.
 
 Bei **Wortagenten** treten vier bis acht Personen in zwei Teams an. Zum Testen allein brauchst du mindestens drei Testspieler. Die Leitung tauscht durch Antippen zweier Plätze die Besetzung und wählt 3, 5 oder 7 Runden sowie 45, 60 oder 90 Sekunden je Phase. Der Schlüssel zeigt, wer den ersten Hinweis gibt. Diese Rolle wechselt jede Runde.
 
@@ -74,7 +82,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten, Quizshow, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

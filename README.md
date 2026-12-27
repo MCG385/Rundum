@@ -2,7 +2,13 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow und „Stadt, Land, Chaos“ wechseln. Zwölf Spiele sind spielbar. Vier weitere Spiele und Looprace haben eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“ und Montagsmaler-Duell wechseln. Dreizehn Spiele sind spielbar. Drei weitere Spiele und Looprace haben eine Vorschau.
+
+Beim **Montagsmaler-Duell** spielen vier bis acht Personen in den Teams Welle und Flamme. Zum Testen allein brauchst du mindestens drei Testspieler. Die Leitung tauscht durch Antippen zweier Plätze die Besetzung und wählt 3, 5 oder 7 Bilder mit jeweils 45, 60 oder 90 Sekunden.
+
+Je eine Person pro Team zeichnet gleichzeitig denselben Begriff. Die anderen sehen nur das eigene Bild und die Tipps des eigenen Teams. Nach der Hälfte und nach drei Vierteln der Zeit kommen bei längeren Wörtern Buchstaben hinzu. Der erste richtige Tipp bringt dem Team einen Punkt. Nach jedem Bild wechseln die Zeichner. Bei Ablauf oder vorzeitigem Auflösen durch die Leitung gibt es keinen Punkt. Anschließend könnt ihr beide Bilder vergleichen und als PNG speichern.
+
+Im Spieleabend erhält jedes Mitglied des Siegerteams einen Punkt. Bei Gleichstand gibt es keinen Sieger. Testspieler zeichnen vorbereitete Motive und raten anhand der sichtbaren Hinweise aus einem begrenzten Wortschatz. Auf GitHub Pages verwaltet der Browser der Lobbygründung beide Zeichenflächen und die Lösung.
 
 Bei **Stadt, Land, Chaos** spielen zwei bis acht Personen 3, 5 oder 7 Runden. In jeder Runde bekommt ihr einen gemeinsamen Anfangsbuchstaben und fünf Kategorien. Die 16 Buchstaben wiederholen sich innerhalb einer Partie nicht. Klassisch spielt ihr mit Stadt, Land, Tier, Beruf und Vorname. Im Chaos-Modus sucht ihr Essen, Tier, Gegenstand, Ausrede und Superkraft. Im gemischten Modus werden jede Runde fünf der neun Kategorien ausgelost.
 
@@ -54,7 +60,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

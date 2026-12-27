@@ -8,7 +8,13 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
-Bei **Flottenfunk** wählt die Spielleitung 6×6 bis 10×10 Felder und zwei bis sechs Schiffe pro Person. Standardmäßig schießt ihr nach jedem Treffer und jedem versenkten Schiff weiter. Schaltet die Option für strikt abwechselnde Züge aus. Zieht die Schiffe aus dem Hafen auf die Karte oder tippt auf das gewünschte Startfeld. Mit **Drehen** oder **R** ändert ihr die Richtung. Für einen schnellen Start wählt **Zufall**. Haben beide **Flotte bereit** gedrückt, beginnt das Gefecht. Die größere Karte zeigt, wo der nächste Schuss fällt.
+**Zuletzt gespielt** zeigt in der Lobby die letzte Partie und wer gewonnen hat. Bei einem geteilten Sieg seht ihr alle Gewinner. Bei einem Abbruch steht dort „Vorzeitig beendet“.
+
+Im **Lobbychat** seht ihr bis zu 40 Nachrichten ab eurem Beitritt. Jede Nachricht darf bis zu 240 Zeichen lang sein. Der Verlauf bleibt beim Spielwechsel erhalten. Auf kleinen Bildschirmen öffnet ihr den Chat über die Sprechblase.
+
+Die Navigation bleibt sichtbar. Längere Listen, der Chat und der Spielbereich scrollen jeweils für sich. Bei Flottenfunk könnt ihr ab 11×11 mit der Lupe zwischen der Gesamtansicht und einem vergrößerten Ausschnitt wechseln.
+
+Bei **Flottenfunk** wählt die Spielleitung 6×6 bis 25×25 Felder und zwei bis sechs Schiffe pro Person. Standardmäßig schießt ihr nach jedem Treffer und jedem versenkten Schiff weiter. Schaltet die Option für strikt abwechselnde Züge aus. Zieht die Schiffe aus dem Hafen auf die Karte oder tippt auf das gewünschte Startfeld. Mit **Drehen** oder **R** ändert ihr die Richtung. Für einen schnellen Start wählt **Zufall**. Haben beide **Flotte bereit** gedrückt, beginnt das Gefecht. Die größere Karte zeigt, wo der nächste Schuss fällt.
 
 Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und eigene Begriffe festlegen. Nach der letzten Runde könnt ihr die Bilder aus dem gemeinsamen Skizzenbuch als PNG speichern.
 

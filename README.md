@@ -2,15 +2,21 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“ und Stille Post XXL wechseln. Looprace ist eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL und Undercover wechseln. Looprace ist eine Vorschau.
+
+Bei **Undercover** kennt eine Person nur die Kategorie. Alle anderen sehen dasselbe Geheimwort. Öffnet eure Rolle und bestätigt mit „Bereit“. Gebt reihum in 30 Sekunden einen kurzen Hinweis. Nach einer oder zwei Hinweisrunden habt ihr 30, 60 oder 120 Sekunden für die Diskussion im Spiel. Die Leitung kann die geheime Wahl vorziehen.
+
+Die meisten Stimmen entscheiden. Bei Gleichstand gibt es eine Stichwahl unter den Führenden. Ohne eindeutige Wahl oder bei falschem Verdacht gewinnt die verdeckte Person. Bei richtiger Wahl gewinnt das Team, außer die aktivierte letzte Chance gelingt. Dafür muss die enttarnte Person das Wort in 20 Sekunden erraten. Im Spieleabend erhält jedes Mitglied der Siegerseite einen Punkt. Testspieler nutzen vorgegebene Hinweise und wählen zufällig.
+
+Auf GitHub Pages verwaltet der Browser der Lobbygründung den vollständigen Spielstand, auch die Rollen. Spielt daher mit einer vertrauten Gruppe.
 
 Bei **Stille Post XXL** starten drei bis acht Personen gleichzeitig mit einem eigenen Satz. Mit „Idee würfeln“ bekommt ihr Vorschläge. Danach zeichnet oder beschreibt ihr immer nur den vorigen Beitrag. Für Bilder stehen 60, 90 oder 120 Sekunden zur Wahl, für Sätze jeweils die Hälfte. Bei Zeitablauf geht der letzte gespeicherte Entwurf weiter. „Frei“ schaltet die Uhr ab.
 
 Nach einem Schritt pro Person deckt die Leitung die Ketten Beitrag für Beitrag auf. Danach könnt ihr unabhängig im Album blättern und Bilder vergrößern oder als PNG speichern. Im Spieleabend zählt die gemeinsame Partie ohne Siegpunkte. Testspieler verwenden vorgezeichnete Motive und zufällige Beschreibungen ohne Bilderkennung.
 
-Bei **Wer würde eher?** stimmen drei bis acht Personen fünfmal verdeckt ab. Ihr habt pro Frage 30 Sekunden. Jede erhaltene Stimme gibt einen Punkt. Nach dem Aufdecken startet die Leitung die nächste Frage. Acht weitere Spielideen findet ihr unter Vorschau.
+Bei **Wer würde eher?** stimmen drei bis acht Personen fünfmal verdeckt ab. Ihr habt pro Frage 30 Sekunden. Jede erhaltene Stimme gibt einen Punkt. Nach dem Aufdecken startet die Leitung die nächste Frage. Sieben weitere Spielideen findet ihr unter Vorschau.
 
-Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat, Memewerk, Stille Post XXL und „Wer würde eher?“ benötigen insgesamt drei Plätze.
+Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat, Memewerk, Stille Post XXL, Undercover und „Wer würde eher?“ benötigen insgesamt drei Plätze.
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
@@ -30,7 +36,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

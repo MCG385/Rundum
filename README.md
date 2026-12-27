@@ -2,7 +2,15 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“ und Bluffshow wechseln. Elf Spiele sind spielbar. Fünf weitere Spiele und Looprace haben eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow und „Stadt, Land, Chaos“ wechseln. Zwölf Spiele sind spielbar. Vier weitere Spiele und Looprace haben eine Vorschau.
+
+Bei **Stadt, Land, Chaos** spielen zwei bis acht Personen 3, 5 oder 7 Runden. In jeder Runde bekommt ihr einen gemeinsamen Anfangsbuchstaben und fünf Kategorien. Die 16 Buchstaben wiederholen sich innerhalb einer Partie nicht. Klassisch spielt ihr mit Stadt, Land, Tier, Beruf und Vorname. Im Chaos-Modus sucht ihr Essen, Tier, Gegenstand, Ausrede und Superkraft. Im gemischten Modus werden jede Runde fünf der neun Kategorien ausgelost.
+
+Schreibt in 45, 60 oder 90 Sekunden eure Begriffe. Die Eingabetaste springt ins nächste Feld. Lücken sind erlaubt. Die Abgabe sperrt nur den eigenen Zettel. Bei Zeitablauf zählen die zuletzt gespeicherten Angaben mit dem richtigen Anfangsbuchstaben und mindestens zwei Buchstaben. Pro Feld sind bis zu 40 Zeichen möglich.
+
+Bei der Prüfung könnt ihr 40 Sekunden lang Einsprüche markieren. Ob ein Begriff zur Kategorie passt, beurteilt die Gruppe. Bei einem Einspruch habt ihr 25 Sekunden für die Abstimmung. Die eigene Markierung ist als „Streichen“ vorausgewählt und lässt sich noch ändern. Nur wenn mehr als die Hälfte der menschlichen Mitspieler für das Streichen stimmt, fällt der Begriff weg. Testspieler nutzen vorbereitete Wörter und stimmen nicht mit.
+
+Für denselben Begriff in einer Kategorie bekommen alle, die ihn genannt haben, je 5 Punkte. Ein einzigartiger Begriff bringt 10 Punkte, die einzige gültige Antwort einer Kategorie 20. Großschreibung, Leerzeichen und Schreibweisen wie „Bär“ und „Baer“ werden beim Vergleich vereinheitlicht. Nach der Auswertung geht es nach 20 Sekunden weiter oder früher, wenn alle bereit sind.
 
 Bei **Bluffshow** erfindet ihr mit drei bis acht Personen eine falsche Antwort. Die Leitung wählt 3, 5 oder 7 Fragen, ein Thema oder eine Mischung und 30, 45 oder 60 Sekunden zum Schreiben. Die 48 Fragen verteilen sich auf Weltall, Weltreise, Wortspiel und Knobelei. Bei Knobelei antwortet ihr mit einer Zahl von 0 bis 9999.
 
@@ -46,7 +54,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

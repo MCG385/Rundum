@@ -2,7 +2,9 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker und Memewerk wechseln. Looprace ist eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk und „Wer würde eher?“ wechseln. Looprace ist eine Vorschau.
+
+Bei **Wer würde eher?** stimmen drei bis acht Personen fünfmal verdeckt ab. Ihr habt pro Frage 30 Sekunden. Jede erhaltene Stimme gibt einen Punkt. Nach dem Aufdecken startet die Leitung die nächste Frage. Neun weitere Spielideen findet ihr unter Vorschau.
 
 Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat und Memewerk benötigen insgesamt drei Plätze.
 

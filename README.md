@@ -2,7 +2,15 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell und Würfelarena wechseln. Vierzehn Spiele sind spielbar. Zwei weitere Spiele und Looprace haben eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena und Wortagenten wechseln. Fünfzehn Spiele sind spielbar. Quizshow und Looprace haben eine Vorschau.
+
+Bei **Wortagenten** treten vier bis acht Personen in zwei Teams an. Zum Testen allein brauchst du mindestens drei Testspieler. Die Leitung tauscht durch Antippen zweier Plätze die Besetzung und wählt 3, 5 oder 7 Runden sowie 45, 60 oder 90 Sekunden je Phase. Der Schlüssel zeigt, wer den ersten Hinweis gibt. Diese Rolle wechselt jede Runde.
+
+Beide Teams sehen dieselben zwölf Wörter. Pro Team kennt nur eine Person die beiden eigenen Ziele. Sie verbindet sie mit einem Wort, das nicht auf dem Feld steht. Beide Teams erhalten ihren Hinweis gleichzeitig. Alle anderen im Team tippen unabhängig auf zwei Karten und bestätigen. Die zwei Wörter mit den meisten Stimmen zählen. Bei Gleichstand hat der nächste ratende Platz nach der Hinweisrolle Vorrang, dann die Reihenfolge der ausgewählten Karten.
+
+Ein Treffer bringt einen Punkt, beide zusammen drei. Fehlt bei Zeitablauf ein Hinweis oder wurden keine Tipps bestätigt, bleibt das Team ohne Punkte. Bei einer Teilabgabe zählen die bestätigten Tipps. Nach der Auflösung geht es nach 14 Sekunden oder per Klick der Leitung weiter. Im Spieleabend erhält jede Person im Siegerteam einen Punkt. Bei Gleichstand gibt es keinen Sieg.
+
+Testspieler geben Hinweise aus einer eigenen Liste mit 48 Themen und 240 Wortkarten. Sie raten nur, wenn niemand im Team selbst raten kann. Sie kennen einige passende Begriffe und tippen sonst zufällig.
 
 In der **Würfelarena** spielen zwei bis acht Personen gleichzeitig. Zum Ausprobieren reicht ein Testspieler. Alle starten mit denselben fünf Würfeln. Tippt die Würfel an, die ihr behalten wollt. Die übrigen könnt ihr bis zu zweimal neu würfeln. Eure Nachwürfe bleiben bis zur Auswertung geheim.
 
@@ -66,7 +74,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

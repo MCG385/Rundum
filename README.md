@@ -2,7 +2,13 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover und „Wer bin ich?“ wechseln. Zehn Spiele sind spielbar. Sechs weitere Spiele und Looprace haben eine Vorschau.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“ und Bluffshow wechseln. Elf Spiele sind spielbar. Fünf weitere Spiele und Looprace haben eine Vorschau.
+
+Bei **Bluffshow** erfindet ihr mit drei bis acht Personen eine falsche Antwort. Die Leitung wählt 3, 5 oder 7 Fragen, ein Thema oder eine Mischung und 30, 45 oder 60 Sekunden zum Schreiben. Die 48 Fragen verteilen sich auf Weltall, Weltreise, Wortspiel und Knobelei. Bei Knobelei antwortet ihr mit einer Zahl von 0 bis 9999.
+
+Findet in 25 Sekunden die richtige Antwort unter den gemischten Einsendungen. Eigene Bluffs könnt ihr nicht wählen. Wer richtig tippt oder die Lösung schon beim Schreiben trifft, bekommt zwei Punkte. Jede Stimme für einen Bluff bringt seinen Urhebern je einen Punkt. Gleiche Antworten erscheinen nur einmal. Sind weniger als vier Antworten vorhanden, ergänzt das Spiel Ablenkungen. Nach der Auflösung geht es nach 18 Sekunden oder mit „Weiter“ von allen zur nächsten Frage. Bei Gleichstand teilen sich die Führenden den Sieg. Ohne Punkte gewinnt niemand. Testspieler nutzen vorbereitete Bluffs und tippen zufällig.
+
+Die Fragen sind selbst formuliert. Die Weltraumfakten wurden mit NASA Science abgeglichen. Die Seiten zu [Merkur](https://science.nasa.gov/mercury/facts/), [Venus](https://science.nasa.gov/venus/facts/), [Mars](https://science.nasa.gov/mars/facts/), [Jupiter](https://science.nasa.gov/jupiter/facts/), [Saturn](https://science.nasa.gov/saturn/facts/), [Enceladus](https://science.nasa.gov/saturn/moons/enceladus/), [Uranus](https://science.nasa.gov/uranus/facts/) und [Neptun](https://science.nasa.gov/neptune/facts/) erklären die Lösungen.
 
 Bei **Wer bin ich?** sehen alle deine Karte außer dir. Wählt einen Stapel mit Tieren, Berufen, Dingen oder Essen, mischt alle 80 Karten oder wählt „Selbst schreiben“. Dann habt ihr 45 Sekunden, um euch jeweils für eine andere Person eine Karte auszudenken. Wer keine Idee hat, kann eine Karte ziehen. Nach Ablauf der Zeit passiert das automatisch.
 
@@ -12,7 +18,7 @@ Bei **Undercover** kennt eine Person nur die Kategorie. Alle anderen sehen dasse
 
 Die meisten Stimmen entscheiden. Bei Gleichstand gibt es eine Stichwahl unter den Führenden. Ohne eindeutige Wahl oder bei falschem Verdacht gewinnt die verdeckte Person. Bei richtiger Wahl gewinnt das Team, außer die aktivierte letzte Chance gelingt. Dafür muss die enttarnte Person das Wort in 20 Sekunden erraten. Im Spieleabend erhält jedes Mitglied der Siegerseite einen Punkt. Testspieler nutzen vorgegebene Hinweise und wählen zufällig.
 
-Auf GitHub Pages verwaltet der Browser der Lobbygründung den vollständigen Spielstand, auch die geheimen Rollen und Karten. Spielt daher mit einer vertrauten Gruppe.
+Auf GitHub Pages verwaltet der Browser der Lobbygründung den vollständigen Spielstand, einschließlich der verdeckten Rollen, Karten, Lösungen und Stimmen. Spielt daher mit einer vertrauten Gruppe.
 
 Bei **Stille Post XXL** starten drei bis acht Personen gleichzeitig mit einem eigenen Satz. Mit „Idee würfeln“ bekommt ihr Vorschläge. Danach zeichnet oder beschreibt ihr immer nur den vorigen Beitrag. Für Bilder stehen 60, 90 oder 120 Sekunden zur Wahl, für Sätze jeweils die Hälfte. Bei Zeitablauf geht der letzte gespeicherte Entwurf weiter. „Frei“ schaltet die Uhr ab.
 
@@ -20,7 +26,7 @@ Nach einem Schritt pro Person deckt die Leitung die Ketten Beitrag für Beitrag 
 
 Bei **Wer würde eher?** stimmen drei bis acht Personen fünfmal verdeckt ab. Ihr habt pro Frage 30 Sekunden. Jede erhaltene Stimme gibt einen Punkt. Nach dem Aufdecken startet die Leitung die nächste Frage. Sieben weitere Spielideen findet ihr unter Vorschau.
 
-Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat, Memewerk, Stille Post XXL, Undercover und „Wer würde eher?“ benötigen insgesamt drei Plätze.
+Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsalat, Memewerk, Stille Post XXL, Undercover, Bluffshow und „Wer würde eher?“ benötigen insgesamt drei Plätze.
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
@@ -40,7 +46,7 @@ Bei **Kritzelblitz** könnt ihr die Zeichenzeit, die Anzahl der Durchgänge und 
 
 Nach einem erkannten Verbindungsabbruch bleibt der Platz fünf Sekunden für einen schnellen Wiedereinstieg reserviert. Danach wird die Person aus der Lobby entfernt. Spielt sie aktiv mit, endet die laufende Partie. Wartende können gehen, ohne die Partie zu unterbrechen.
 
-Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
+Nach „Spiel starten“ legt die Leitung die Regeln direkt in Flottenfunk, Kritzelblitz, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, Bildsalat und Guess Poker fest. Vor jeder Partie zählen alle gemeinsam von drei herunter. Die Spieltöne kannst du oben über das Lautsprechersymbol ausschalten. Der Browser merkt sich deine Wahl.
 
 Bei **Bildsalat** füllt ihr bis zu drei Lücken mit Handkarten, eigenen Texten und animierten Bildantworten. Eine wechselnde Jury oder die ganze Gruppe wählt den besten Beitrag. Zehn Sets bieten insgesamt 5.000 Antworten und 1.000 Aufgaben mit ein bis drei Lücken. Darin enthalten sind Varianten aus thematischen Textbausteinen und 31 Bonuskarten. Das Set Ü18 ist beim ersten Aufruf aus. Ohne Ü18 spielt ihr mit 4.486 Antworten und 900 Aufgaben. Die Bonuskarten nutzen einzelne Wörter aus [Spielwörter](https://github.com/marekventur/spielwoerter) (CC0). Eigene Sets lassen sich im Browser speichern. Externe Bildlinks sind standardmäßig deaktiviert.
 

@@ -10,6 +10,10 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
+Über den **Pokal** in der Lobby kann die Spielleitung einen Spieleabend starten. Die Rangliste zählt für jeden Sieg einen Punkt, bei einem geteilten Sieg für alle auf Platz eins. Am Kartentisch zählt jede abgeschlossene Hand. Abbrüche und Vorschauen zählen nicht. Bei einem Namenswechsel bleiben die Punkte am Platz. Wer die Lobby verlässt, bleibt mit dem bisherigen Ergebnis in der Wertung. Ein neuer Platz beginnt bei null.
+
+In der **Rangliste** seht ihr die letzten acht Partien. Mit „Siegerehrung starten“ zeigt die Spielleitung allen den Endstand. Er bleibt bis zum nächsten Spieleabend oder bis sich die Lobby auflöst erhalten.
+
 **Zuletzt gespielt** zeigt in der Lobby die letzte Partie und wer gewonnen hat. Bei einem geteilten Sieg seht ihr alle Gewinner. Bei einem Abbruch steht dort „Vorzeitig beendet“.
 
 Im **Lobbychat** seht ihr bis zu 40 Nachrichten ab eurem Beitritt. Jede Nachricht darf bis zu 240 Zeichen lang sein. Der Verlauf bleibt beim Spielwechsel erhalten. Auf kleinen Bildschirmen öffnet ihr den Chat über die Sprechblase.

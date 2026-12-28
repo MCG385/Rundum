@@ -2,6 +2,10 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
+**Rundum als App** · Unter „Hilfe“ findest du die Installation für deinen Browser. Auf iPhone und iPad kannst du in Safari über „Teilen“ und „Zum Home-Bildschirm“ starten. Nach dem ersten vollständigen Laden kannst du den Katalog, Favoriten und lokale Profile auch ohne Verbindung nutzen. Gemeinsame Partien brauchen eine Verbindung.
+
+**Updates** · Ein Punkt am Fragezeichen zeigt an, dass eine neue Version bereitsteht. Spiele in Ruhe zu Ende. Schließe danach alle Rundum-Tabs und App-Fenster und öffne Rundum erneut. Raumcodes, Chats, Handkarten und andere private Spielinhalte werden nicht im App-Cache gespeichert.
+
 Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten und Quizshow wechseln. Sechzehn Spiele sind spielbar. Looprace ist eine Demo.
 
 Bei der **Quizshow** spielen zwei bis acht Personen. Zum Ausprobieren genügt ein Testspieler. Die Leitung wählt 3, 5 oder 8 Fragen aus 60 selbst formulierten Aufgaben. Es gibt Kopfsport, Wörter, Weltreise, Natur, Alltag und einen Mix aus allen Themen. Ihr habt jeweils 10, 15 oder 20 Sekunden zum Buzzern und danach genauso lange zum Antworten.

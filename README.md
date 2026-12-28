@@ -66,7 +66,7 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
-Über den **Pokal** in der Lobby kann die Spielleitung einen Spieleabend starten. Die Rangliste zählt für jeden Sieg einen Punkt, bei einem geteilten Sieg für alle auf Platz eins. Am Kartentisch zählt jede abgeschlossene Hand. Abbrüche und Vorschauen zählen nicht. Bei einem Namenswechsel bleiben die Punkte am Platz. Wer die Lobby verlässt, bleibt mit dem bisherigen Ergebnis in der Wertung. Ein neuer Platz beginnt bei null.
+Über den **Pokal** in der Lobby kann die Spielleitung einen Spieleabend starten. Die Rangliste zählt für jeden Sieg einen Punkt, bei einem geteilten Sieg für alle auf Platz eins. Am Kartentisch zählt jede freie Hand oder das gesamte abgeschlossene Kartenturnier. Abbrüche und Vorschauen zählen nicht. Bei einem Namenswechsel bleiben die Punkte am Platz. Wer die Lobby verlässt, bleibt mit dem bisherigen Ergebnis in der Wertung. Ein neuer Platz beginnt bei null.
 
 In der **Rangliste** seht ihr die letzten acht Partien. Mit „Siegerehrung starten“ zeigt die Spielleitung allen den Endstand. Er bleibt bis zum nächsten Spieleabend oder bis sich die Lobby auflöst erhalten.
 
@@ -113,6 +113,12 @@ Unter **Azala-Liste** könnt ihr eine eigene oder freigegebene Liste lokal speic
 Die Lobby ist zunächst privat. Aktiviere beim Erstellen „Öffentliche Lobby“ oder klicke später neben „Einladen“ auf „Privat“. Über „Offene Lobbys“ kann dann jeder ohne Einladung beitreten. Die Suche zeigt Spiel und Belegung mit einer kurzen Kennung. Profilnamen, Einladungscode und Spielstand bleiben außerhalb der Liste. Beim Sperren oder Starten wird die Freigabe zurückgesetzt. Volle Tische werden ausgeblendet und tauchen bei einem freien Platz wieder auf.
 
 In der Lobby scrollen Spielauswahl und Spielerliste getrennt. Im Profil lassen sich zwölf Figuren, 16 Farben, elf Accessoires für Kopf und Gesicht und sechs animierte Effekte kombinieren. Die Vorschau lässt sich pausieren.
+
+Am **Kartentisch** spielen zwei bis acht Personen um Spielpunkte. Zur Wahl stehen Texas Hold’em, Blackjack, Mau-Mau, Fünf Stiche, Schwimmen und Siebener raus. Im freien Spiel kann die Leitung nach jeder Hand wechseln.
+
+- **Schwimmen** · Wähle eine Handkarte und danach eine Karte aus der Mitte, tausche alle drei oder schiebe. Werte derselben Farbe zählen zusammen. Ein Ass zählt elf, ein Bild zehn und ein Drilling 30½. Mit 31 endet die Hand sofort. Wer klopft, lässt alle anderen noch einmal ziehen.
+- **Siebener raus** · Herz 7 beginnt. Eröffne eine neue Farbe mit der 7 oder verlängere eine Reihe mit der nächsthöheren oder nächstniedrigeren Karte derselben Farbe. Wer nicht legen kann, wird übersprungen. Die erste leere Hand gewinnt.
+- **Turnier** · Wähle zwei bis acht Hände in Spielreihenfolge. Varianten dürfen sich wiederholen. „Alle sechs“ erstellt eine gemischte Serie. Pro Hand erhalten alle Gewinner je einen Turnierpunkt. Bei Blackjack zählt jeder Sieg gegen die Bank. Ein Unentschieden mit der Bank gibt keinen Punkt. Am Ende gewinnt, wer die meisten Hände gewonnen hat. Mehrere Personen können den Sieg teilen. Ohne gewonnene Hand bleibt das Turnier unentschieden.
 
 Bei **Memewerk** bekommen alle pro Runde dasselbe Motiv. Die Spielleitung kann 64 Bilder und 18 GIFs direkt im Spiel durchsuchen. Wählt die Motive in Spielreihenfolge aus oder lasst Plätze für zufällige Vorlagen frei. Das Spiel verwendet jede Vorlage höchstens einmal. Für eigene Bilder sind JPG, PNG und WebP bis 10 MB möglich. Gib eine kurze Beschreibung ein und bestätige, dass du das Bild teilen und den Download erlauben darfst. Der Browser verkleinert es vor dem Versand. Die Spielleitung hält die bereinigte JPEG-Kopie im Spielstand der Partie vor. Die Mitspielenden sehen sie erst in der jeweiligen Runde.
 

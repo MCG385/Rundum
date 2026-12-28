@@ -76,7 +76,15 @@ Im **Lobbychat** seht ihr bis zu 40 Nachrichten ab eurem Beitritt. Jede Nachrich
 
 Die Navigation bleibt sichtbar. Längere Listen, der Chat und der Spielbereich scrollen jeweils für sich. Bei Flottenfunk könnt ihr ab 11×11 mit der Lupe zwischen der Gesamtansicht und einem vergrößerten Ausschnitt wechseln.
 
-Bei **Flottenfunk** wählt die Spielleitung 6×6 bis 25×25 Felder und zwei bis sechs Schiffe pro Person. Standardmäßig schießt ihr nach jedem Treffer und jedem versenkten Schiff weiter. Schaltet die Option für strikt abwechselnde Züge aus. Zieht die Schiffe aus dem Hafen auf die Karte oder tippt auf das gewünschte Startfeld. Mit **Drehen** oder **R** ändert ihr die Richtung. Für einen schnellen Start wählt **Zufall**. Haben beide **Flotte bereit** gedrückt, beginnt das Gefecht. Die größere Karte zeigt, wo der nächste Schuss fällt.
+Bei **Flottenfunk** spielt ihr zu zweit im Duell. Ab drei Personen teilt euch das Spiel in Nord und Süd auf. Die Spielleitung kann zwei Plätze antippen, um sie zu tauschen. Der Platz mit Anker stellt die gemeinsame Flotte auf. Nach jedem Zug wechselt die Schussberechtigung im Team zum nächsten Platz. Ein weiterer Schuss im selben Zug bleibt bei derselben Person. Im Spieleabend erhält jedes Mitglied der siegreichen Flotte einen Punkt.
+
+Wählt 6×6 bis 25×25 Felder und zwei bis sechs Schiffe je Flotte. Zieht die Schiffe auf die Karte oder tippt auf das Startfeld. **Drehen** oder **R** ändert die Richtung. **Zufall** verteilt die gesamte Flotte einschließlich einer aktivierten Mine. Sobald beide Seiten bestätigen, beginnt das Gefecht. Normalerweise dürft ihr nach einem Treffer erneut schießen. Die Leitung kann diese Regel abschalten.
+
+Drei Extras sind einzeln zuschaltbar und pro Flotte einmal verfügbar.
+
+- **Sonar** zeigt nur eurem Team die Zahl der noch intakten Schiffsfelder in einem 3×3-Bereich. Die Anzeige bleibt aktuell und ihr dürft sofort schießen.
+- **Kreuzsalve** beschießt das Ziel und seine vier direkten Nachbarfelder. Bereits beschossene Felder zählen nicht erneut.
+- **Mine** legt ihr beim Aufstellen auf ein freies Wasserfeld. Wer die Mine trifft, gibt den Zug ab. Die Gegenseite bekommt einen Extraschuss, auch bei ausgeschalteter Trefferregel. Das Versenken der letzten gegnerischen Schiffsteile beendet die Partie sofort.
 
 Bei **Kritzelblitz** könnt ihr vor der Runde zwischen dem Mix mit 800 Begriffen und vier Themenpaketen wählen. Tierwelt, Küche, Reise und Fantasie enthalten jeweils 144 Vorschläge, je 48 für Leicht, Mittel und Knifflig. Die Pakete überschneiden sich mit dem Mix. Klickt auf ein Wort, drückt 1, 2 oder 3 oder zeichnet direkt den ersten Vorschlag. Mit **Neu** könnt ihr vor dem Zeichnen einmal neu mischen. Spielt ihr nur mit eigenen Wörtern, braucht ihr dafür mindestens sechs Begriffe.
 

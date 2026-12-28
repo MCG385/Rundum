@@ -66,6 +66,12 @@ Für einen Test ohne weitere Personen kannst du Testspieler hinzufügen. Bildsal
 
 Über **Meine Lobby** kommst du jederzeit zurück zur Runde. Während ihr stöbert, bleibt die Gruppe verbunden. Unter **Spielerzahl** passt sich „Unsere Runde“ automatisch der Lobbygröße an. Außerdem könnt ihr nach Kategorie filtern und die Spiele nach Namen oder Spielerzahl sortieren.
 
+**Zuschauen** · Zusätzlich zu acht Spielplätzen gibt es vier Zuschauerplätze. Wähle beim Beitritt „Als Zuschauer beitreten“ oder wechsle in der Lobby über „Zuschauen“ und „Mitspielen“. Die Leitung muss ihre Rolle vor dem Zuschauen übergeben. Wer während einer Partie regulär beitritt, schaut bis zur nächsten Runde zu und hat dann einen Spielplatz.
+
+Die Zuschaueransicht zeigt je nach Spiel den Fortschritt, die Punktestände, offene Tischkarten, öffentliche Treffer oder die Live-Zeichnung. Eigene Handkarten, geheime Rollen, Lösungen, private Entwürfe und hochgeladene Fotos bleiben in dieser Ansicht verborgen. Zuschauer können im Lobbychat schreiben. Sie müssen sich nicht bereitmelden, stimmen nicht mit ab und erhalten keine Spielpunkte.
+
+**Abstimmung** · Herzen bleiben unverbindliche Spielwünsche. Sobald mindestens zwei Personen mitspielen, kann die Leitung eine verbindliche Abstimmung starten. Jede mitspielende Person wählt einmal aus den passenden Spielen. Bots stimmen nicht mit. Die anderen sehen bis zur letzten Stimme nur den Fortschritt. Dann wird das Spiel mit den meisten Stimmen ausgewählt. Bei Gleichstand entscheidet das Los. Die Leitung kann eine laufende Wahl abbrechen. Das Ergebnis gilt bis zum Start oder bis sich die Besetzung der Spielplätze ändert.
+
 Über den **Pokal** in der Lobby kann die Spielleitung einen Spieleabend starten. Die Rangliste zählt für jeden Sieg einen Punkt, bei einem geteilten Sieg für alle auf Platz eins. Am Kartentisch zählt jede freie Hand oder das gesamte abgeschlossene Kartenturnier. Abbrüche und Vorschauen zählen nicht. Bei einem Namenswechsel bleiben die Punkte am Platz. Wer die Lobby verlässt, bleibt mit dem bisherigen Ergebnis in der Wertung. Ein neuer Platz beginnt bei null.
 
 In der **Rangliste** seht ihr die letzten acht Partien. Mit „Siegerehrung starten“ zeigt die Spielleitung allen den Endstand. Er bleibt bis zum nächsten Spieleabend oder bis sich die Lobby auflöst erhalten.

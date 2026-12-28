@@ -120,6 +120,12 @@ Die Lobby ist zunächst privat. Aktiviere beim Erstellen „Öffentliche Lobby�
 
 In der Lobby scrollen Spielauswahl und Spielerliste getrennt. Im Profil lassen sich zwölf Figuren, 16 Farben, elf Accessoires für Kopf und Gesicht und sechs animierte Effekte kombinieren. Die Vorschau lässt sich pausieren.
 
+**Lokale Profile** · Öffne oben deine Figur oder in der Lobby den Stift neben deinem Namen. Unter „Profile“ kannst du außerhalb einer Lobby bis zu acht Profile anlegen und wechseln. Auf demselben Gerät kann jeder mit Zugriff auf diesen Browser die Profile sehen. Beim Löschen der Websitedaten gehen sie einschließlich der Erfolge verloren.
+
+**Erfolge** · Die erste Partie bringt einen Schal, der erste Sieg eine Medaille und die dritte Partie Konfetti. Drei verschiedene Spiele schalten die Collegejacke frei, fünf Siege die Kristalle und acht verschiedene Spiele den Sternenflug. Wähle ein freigeschaltetes Extra und bestätige mit „Speichern“. Ein Punkt am Profil zeigt neue Extras an.
+
+**Verlauf** · Pro Profil siehst du die Anzahl der Partien und Siege je Spiel sowie die letzten 40 Ergebnisse. Geteilte Siege zählen für alle Gewinner. Am Kartentisch zählt jede freie Hand, beim Turnier nur das fertige Turnier. Zuschauen, abgebrochene Partien und Demos zählen nicht. Im Verlauf bleiben Namen anderer Personen, Chat, Handkarten, Antworten und geheime Rollen außen vor.
+
 Am **Kartentisch** spielen zwei bis acht Personen um Spielpunkte. Zur Wahl stehen Texas Hold’em, Blackjack, Mau-Mau, Fünf Stiche, Schwimmen und Siebener raus. Im freien Spiel kann die Leitung nach jeder Hand wechseln.
 
 - **Schwimmen** · Wähle eine Handkarte und danach eine Karte aus der Mitte, tausche alle drei oder schiebe. Werte derselben Farbe zählen zusammen. Ein Ass zählt elf, ein Bild zehn und ein Drilling 30½. Mit 31 endet die Hand sofort. Wer klopft, lässt alle anderen noch einmal ziehen.

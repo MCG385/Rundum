@@ -4,6 +4,12 @@
 
 **Rundum als App** · Unter „Hilfe“ findest du die Installation für deinen Browser. Auf iPhone und iPad kannst du in Safari über „Teilen“ und „Zum Home-Bildschirm“ starten. Nach dem ersten vollständigen Laden kannst du den Katalog, Favoriten und lokale Profile auch ohne Verbindung nutzen. Gemeinsame Partien brauchen eine Verbindung.
 
+**Sprachchat** · Öffne in der Lobby oder im Spiel das Kopfhörersymbol und wähle „Mit Mikrofon beitreten“. Erst dann fragt Rundum nach Zugriff. Ab dem Beitritt ist das Mikrofon aktiv. Auch Zuschauer können beitreten. Die Zahl am Symbol zeigt, wie viele Personen im Sprachchat sind. Das grüne Mikrofon zeigt an, dass du senden kannst.
+
+Mit „Stummschalten“ bleibst du im Gespräch. Mit den Reglern passt du jede Stimme nur für dich an. Der Lautsprecher für die Spieltöne bleibt davon unabhängig. Schließt du das Menü oder wechselst das Spiel, läuft der Sprachchat weiter. „Auflegen“ beendet ihn und gibt das Mikrofon frei. Nach Verbindungsverlust oder Neuladen musst du erneut beitreten.
+
+Für den Sprachchat brauchst du Mikrofonzugriff und HTTPS oder localhost. Der Ton läuft direkt zwischen den Teilnehmenden über WebRTC. Andere Gesprächsteilnehmer können dabei deine IP-Adresse sehen. Auf GitHub Pages hilft ein STUN-Server von Google beim Verbindungsaufbau. Es gibt keinen zusätzlichen Server zur Weiterleitung des Tons. Manche Netzwerke lassen deshalb keine Sprachverbindung zu. Rundum zeichnet keine Gespräche auf.
+
 **Updates** · Ein Punkt am Fragezeichen zeigt an, dass eine neue Version bereitsteht. Spiele in Ruhe zu Ende. Schließe danach alle Rundum-Tabs und App-Fenster und öffne Rundum erneut. Raumcodes, Chats, Handkarten und andere private Spielinhalte werden nicht im App-Cache gespeichert.
 
 Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten und Quizshow wechseln. Sechzehn Spiele sind spielbar. Looprace ist eine Demo.

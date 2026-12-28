@@ -4,6 +4,10 @@
 
 **Rundum als App** · Unter „Hilfe“ findest du die Installation für deinen Browser. Auf iPhone und iPad kannst du in Safari über „Teilen“ und „Zum Home-Bildschirm“ starten. Nach dem ersten vollständigen Laden kannst du den Katalog, Favoriten und lokale Profile auch ohne Verbindung nutzen. Gemeinsame Partien brauchen eine Verbindung.
 
+**TV-Modus** · Erstelle auf deinem Handy eine Lobby. Öffne Rundum auf dem Fernseher und wähle „Meine Lobby“ → „TV verbinden“. Gib den Lobbycode ein. An einem angeschlossenen Bildschirm kannst du auch über „Einladen“ die TV-Ansicht in einem eigenen Tab öffnen. Lass das Handy mit der erstellten Lobby auf GitHub Pages verbunden.
+
+Weitere Spieler können in der offenen Lobby den QR-Code am TV scannen. Alle bedienen das Spiel auf ihren eigenen Geräten. Bis zu zwei Bildschirme zeigen je nach Spiel den öffentlichen Fortschritt, offene Karten, Zeichnungen und Ergebnisse. Sie belegen keinen Spielerplatz und erhalten weder private Handkarten noch Rollen oder Lobbychat. Sperren blendet den Code aus und verhindert neue Verbindungen. Bereits verbundene Bildschirme bleiben dabei.
+
 **Sprachchat** · Öffne in der Lobby oder im Spiel das Kopfhörersymbol und wähle „Mit Mikrofon beitreten“. Erst dann fragt Rundum nach Zugriff. Ab dem Beitritt ist das Mikrofon aktiv. Auch Zuschauer können beitreten. Die Zahl am Symbol zeigt, wie viele Personen im Sprachchat sind. Das grüne Mikrofon zeigt an, dass du senden kannst.
 
 Mit „Stummschalten“ bleibst du im Gespräch. Mit den Reglern passt du jede Stimme nur für dich an. Der Lautsprecher für die Spieltöne bleibt davon unabhängig. Schließt du das Menü oder wechselst das Spiel, läuft der Sprachchat weiter. „Auflegen“ beendet ihn und gibt das Mikrofon frei. Nach Verbindungsverlust oder Neuladen musst du erneut beitreten.

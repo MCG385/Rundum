@@ -90,6 +90,10 @@ Die Zuschaueransicht zeigt je nach Spiel den Fortschritt, die Punktestände, off
 
 In der **Rangliste** seht ihr die letzten acht Partien. Mit „Siegerehrung starten“ zeigt die Spielleitung allen den Endstand. Er bleibt bis zum nächsten Spieleabend oder bis sich die Lobby auflöst erhalten.
 
+**Hausregeln · 18+** findest du in der Lobby unter dem Pokal, auch ohne laufenden Spieleabend. Sie sind zunächst aus. Bestätige selbst, dass du mindestens 18 bist, und wähle „Alkoholfrei“ oder „Trinkspiel“. Nur dein Tab kennt deine Auswahl. Sobald du die Seite neu lädst, die Lobby verlässt, zum Zuschauen wechselst oder die Verbindung verlierst, ist sie wieder aus.
+
+Nach einer abgeschlossenen Partie leuchtet dein Pokal. Öffne ihn für deine persönliche Aufgabe. Am Kartentisch zählt beim Zurückkehren in die Lobby nur die letzte Hand. Du kannst für jede Karte die alkoholfreie Variante wählen, überspringen oder die Hausregeln ausschalten. Alle spielen unabhängig davon weiter, die Wertung bleibt gleich.
+
 **Zuletzt gespielt** zeigt in der Lobby die letzte Partie und wer gewonnen hat. Bei einem geteilten Sieg seht ihr alle Gewinner. Bei einem Abbruch steht dort „Vorzeitig beendet“.
 
 Im **Lobbychat** seht ihr bis zu 40 Nachrichten ab eurem Beitritt. Jede Nachricht darf bis zu 240 Zeichen lang sein. Der Verlauf bleibt beim Spielwechsel erhalten. Auf kleinen Bildschirmen öffnet ihr den Chat über die Sprechblase.

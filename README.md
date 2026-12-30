@@ -2,6 +2,23 @@
 
 [Direkt spielen](https://mcg385.github.io/Rundum/)
 
+### Weltblick
+
+**2 bis 8 Personen** · Wählt Welt, Europa oder Deutschland und spielt 3, 5, 10 oder 15 Orte. Für eine erste Runde reicht ein Testspieler. Alle starten mit derselben Blickrichtung. Zieht das Panorama mit Maus oder Finger. Am Handy öffnet ihr über „Karte öffnen“ die Tippkarte. Setzt die Markierung und bestätigt mit „Tipp abgeben“. Bis dahin könnt ihr sie verschieben. Über „Bild“ kommt ihr zurück zum Panorama.
+
+- **Klassisch** gibt es bis zu 5.000 Punkte pro Ort. Je kleiner das Gebiet, desto genauer müsst ihr tippen.
+- **Duell** beginnt mit 6.000 Leben pro Person. Der Abstand zum besten Rundenergebnis wird abgezogen. Wer keine Leben mehr hat, schaut zu.
+- **Teams** ist ab vier Plätzen verfügbar. Tauscht vor dem Start die Plätze. Ihr seht die abgegebenen Tipps eures Teams. Der Durchschnitt aller Teammitglieder zählt.
+- **Blitz** verkürzt die Restzeit nach dem ersten menschlichen Tipp auf höchstens zehn Sekunden. Drehen und Zoomen lassen sich getrennt abschalten.
+
+Fehlende Tipps zählen als null Punkte. Bei der Auflösung zeigen die Linien eure Entfernung zum Ziel. Ein Klick auf den Ortsnamen öffnet Google Maps in einem neuen Tab. Mit der Tastatur könnt ihr die Karte fokussieren, mit Pfeiltasten verschieben und mit Eingabe die Mitte markieren. Plus und Minus zoomen, Pos1 setzt die Ansicht zurück.
+
+Die 49 frei drehbaren Aufnahmen aus 18 Ländern stammen von [Poly Haven](https://polyhaven.com/license) und stehen unter CC0. Ihr bleibt pro Runde an einem festen Standort. Die Spielkarte verwendet [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). Es gibt keine eingeblendeten Straßennamen im Panorama. Orts- und Straßenschilder im Foto sind Hinweise. Auf GitHub Pages kennt der Gastgeber den gesamten Spielstand. Spielt mit einer vertrauten Gruppe.
+
+[Panoramanachweise](welt/CREDITS.txt) · [Kartennachweise](welt/map/CREDITS.txt)
+
+### Rundum
+
 **Rundum als App** · Unter „Hilfe“ findest du die Installation für deinen Browser. Auf iPhone und iPad kannst du in Safari über „Teilen“ und „Zum Home-Bildschirm“ starten. Nach dem ersten vollständigen Laden kannst du den Katalog, Favoriten und lokale Profile auch ohne Verbindung nutzen. Gemeinsame Partien brauchen eine Verbindung.
 
 **TV-Modus** · Erstelle auf deinem Handy eine Lobby. Öffne Rundum auf dem Fernseher und wähle „Meine Lobby“ → „TV verbinden“. Gib den Lobbycode ein. An einem angeschlossenen Bildschirm kannst du auch über „Einladen“ die TV-Ansicht in einem eigenen Tab öffnen. Lass das Handy mit der erstellten Lobby auf GitHub Pages verbunden.
@@ -16,7 +33,7 @@ Für den Sprachchat brauchst du Mikrofonzugriff und HTTPS oder localhost. Der To
 
 **Updates** · Ein Punkt am Fragezeichen zeigt an, dass eine neue Version bereitsteht. Spiele in Ruhe zu Ende. Schließe danach alle Rundum-Tabs und App-Fenster und öffne Rundum erneut. Raumcodes, Chats, Handkarten und andere private Spielinhalte werden nicht im App-Cache gespeichert.
 
-Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten und Quizshow wechseln. Sechzehn Spiele sind spielbar. Looprace ist eine Demo.
+Private und offene Spieleabende im Browser. Erstelle eine Lobby und teile den Einladungslink mit deiner Gruppe. Ihr könnt zwischen Kartentisch, Weltblick, Kritzelblitz, Flottenfunk, Bildsalat, Guess Poker, Memewerk, „Wer würde eher?“, Stille Post XXL, Undercover, „Wer bin ich?“, Bluffshow, „Stadt, Land, Chaos“, Montagsmaler-Duell, Würfelarena, Wortagenten und Quizshow wechseln. Siebzehn Spiele sind spielbar. Looprace ist eine Demo.
 
 Bei der **Quizshow** spielen zwei bis acht Personen. Zum Ausprobieren genügt ein Testspieler. Die Leitung wählt 3, 5 oder 8 Fragen aus 60 selbst formulierten Aufgaben. Es gibt Kopfsport, Wörter, Weltreise, Natur, Alltag und einen Mix aus allen Themen. Ihr habt jeweils 10, 15 oder 20 Sekunden zum Buzzern und danach genauso lange zum Antworten.
 

@@ -1,0 +1,13 @@
+Made with Natural Earth. Free public-domain vector map data.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Source layers
+https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries_lakes.zip
+https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip
+https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries_lakes.zip
+https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces_lines.zip
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip
+https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_populated_places.zip
+
+The vectors are simplified and projected onto a Miller cylindrical map.
+Labels use the Natural Earth German names where provided.
